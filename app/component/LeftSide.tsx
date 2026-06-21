@@ -37,6 +37,7 @@ const LeftSide = () => {
 
             <div className="relative flex size-50 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
               <Image
+              className="w-auto h-auto"
                 src="/images/music-man.png"
                 alt="Music"
                 width={100}
