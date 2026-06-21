@@ -139,3 +139,6 @@ body{
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+@theme {
+  --animate-spin-slow: spin 3s linear infinite;
+}
