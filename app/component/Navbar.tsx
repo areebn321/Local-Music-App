@@ -22,7 +22,10 @@ const Navbar = () => {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 text-slate-900 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-[#070d19]/95 dark:text-white">
       <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2 font-bold tracking-tight">
+        <Link
+          href="/"
+          className="flex items-center gap-2 font-bold tracking-tight"
+        >
           <span className="grid size-9 place-items-center rounded-xl bg-blue-600 text-white shadow-sm shadow-blue-600/30">
             <Music2 className="size-5" />
           </span>
@@ -56,7 +59,7 @@ const Navbar = () => {
           variant="outline"
           size="icon-lg"
           onClick={toggleTheme}
-          className="size-10 rounded-xl text-slate-700 dark:text-slate-200"
+          className="size-10 rounded-xl text-slate-700 dark:text-slate-200 cursor-pointer"
           aria-label="Toggle light and dark mode"
           title="Toggle theme"
         >

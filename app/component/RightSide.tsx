@@ -19,11 +19,12 @@ const RightSide = () => {
   return (
     <div className="flex w-1/2 items-center justify-center text-slate-900 dark:text-slate-100">
       <div className="flex w-full items-center justify-center">
-        <div className="flex min-h-[70vh] w-3/4 flex-col items-center justify-center gap-5 rounded-3xl border border-slate-200 bg-white p-10 shadow-xl shadow-slate-200/60 transition-colors dark:border-slate-800 dark:bg-[#0d1728] dark:shadow-black/20">
+        <div className="flex h-[80vh] w-3/4 flex-col items-center justify-center gap-5 rounded-3xl border border-slate-200 bg-white p-10 shadow-xl shadow-slate-200/60 transition-colors dark:border-slate-800 dark:bg-[#0d1728] dark:shadow-black/20">
           <div className="flex size-20 items-center justify-center rounded-full bg-slate-100 ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
             <Image
               src="/images/music-man.png"
-              className="w-auto h-auto"
+              className="h-auto w-auto"
+              loading="eager"
               alt="Music"
               width={30}
               height={30}
@@ -36,7 +37,7 @@ const RightSide = () => {
             <input
               type="text"
               placeholder="Search..."
-              className="dark:bg-gray-900 dark:text-white w-full h-8 rounded-sm px-3 border-2"
+              className="dark:bg-gray-900 dark:text-white w-full h-8 rounded-sm px-3 border-2 placeholder:text-gray-400"
               value={filterValue}
               onChange={(e) => setFilterValue(e.target.value)}
             />

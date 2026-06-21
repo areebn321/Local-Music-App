@@ -29,7 +29,7 @@ const LeftSide = () => {
   return (
     <div className="flex w-1/2 items-center justify-center text-slate-900 dark:text-slate-100">
       <div className="flex w-full items-center justify-center">
-        <div className="flex min-h-[70vh] w-3/4 flex-col items-center justify-center gap-5 rounded-3xl border border-slate-200 bg-white p-10 shadow-xl shadow-slate-200/60 transition-colors dark:border-slate-800 dark:bg-[#0d1728] dark:shadow-black/20">
+        <div className="flex h-[80vh] w-3/4 flex-col items-center justify-center gap-5 rounded-3xl border border-slate-200 bg-white p-10 shadow-xl shadow-slate-200/60 transition-colors dark:border-slate-800 dark:bg-[#0d1728] dark:shadow-black/20">
           <div className="relative flex items-center justify-center">
             <div className="absolute size-56 animate-spin-slow rounded-full bg-[conic-gradient(#5B7CFF,#55D6A9,#5B7CFF)]" />
 
@@ -37,8 +37,9 @@ const LeftSide = () => {
 
             <div className="relative flex size-50 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
               <Image
-              className="w-auto h-auto"
+                loading="eager"
                 src="/images/music-man.png"
+                className="h-auto w-auto"
                 alt="Music"
                 width={100}
                 height={100}
